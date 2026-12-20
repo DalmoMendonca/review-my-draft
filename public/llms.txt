@@ -1,0 +1,7 @@
+# Review My Draft — AI Writing Feedback and Inline Edits
+
+Get persona-based writing feedback, inline suggestions and margin comments on a draft.
+
+- [Application](https://review.dalmo.ai/)
+- [How to review a writing draft with different reader perspectives](https://review.dalmo.ai/guide/): Use persona-based writing feedback to examine clarity, audience, structure and line edits.
+- [Project collection](https://dalmo.ai/projects/)

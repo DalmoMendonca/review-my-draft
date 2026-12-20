@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin/
+Disallow: /.netlify/
+Sitemap: https://review.dalmo.ai/sitemap.xml
